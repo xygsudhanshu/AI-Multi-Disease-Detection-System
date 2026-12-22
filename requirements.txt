@@ -3,5 +3,6 @@ tensorflow
 pillow
 opencv-python-headless
 numpy
-scikit-learn
 pandas
+xgboost
+scikit-learn
